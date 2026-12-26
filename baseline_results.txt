@@ -1,0 +1,63 @@
+MICROSOFT IMAGINE CUP
+WEEK 1 – OVERVIEW
+
+Organizer: Microsoft
+Domain: Domain 2 – Software Development & Cloud Technologies
+Duration: Days 1–5
+Programming Language: Python
+
+ABOUT WEEK 1:
+
+Week 1 focuses on developing basic programming knowledge and logical thinking. The main objective is to build a strong foundation in Python programming and understand essential software development concepts.
+
+WEEK 1 OBJECTIVES:
+
+1. Assess my current programming and logical thinking skills.
+2. Install and configure the required development environment.
+3. Understand variables and data types.
+4. Practise input and output operations.
+5. Learn conditional statements and loops.
+6. Create a GitHub repository and record baseline results.
+
+DAILY ACTIVITIES:
+
+Day 1 – Baseline Assessment
+Complete a basic assessment of programming knowledge and logical thinking.
+
+Day 2 – Environment Setup
+Install an IDE, Python runtime and Git. Verify that the environment works correctly.
+
+Day 3 – Python Fundamentals
+Practise variables, data types, and input/output operations.
+
+Day 4 – Conditional Statements and Loops
+Solve five beginner-level Python exercises using conditions and loops.
+
+Day 5 – GitHub and Baseline Results
+Record baseline assessment results and maintain the GitHub repository.
+
+EXPECTED OUTCOMES:
+
+- Basic understanding of Python programming.
+- Improved logical thinking.
+- Knowledge of variables and data types.
+- Ability to write simple Python programs.
+- Understanding of conditional statements and loops.
+- Familiarity with Git and GitHub.
+
+TOOLS USED:
+
+- Python
+- Visual Studio Code
+- Git
+- GitHub
+
+FINAL DELIVERABLE:
+
+A Week 1 learning report with supporting proofs, including baseline assessment results, Python practice programs and screenshots.
+
+CONCLUSION:
+
+Week 1 provides the foundation for my Microsoft Imagine Cup journey. By completing these activities, I aim to improve my programming knowledge and prepare for more advanced software development tasks.
+
+Status: In Progress
